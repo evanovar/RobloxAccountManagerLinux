@@ -1,0 +1,5 @@
+<gresources>
+  <gresource prefix="/io/github/evanovar/RobloxAccountManagerLinux/icons">
+    <file alias="scalable/apps/io.github.evanovar.RobloxAccountManagerLinux.svg">ram-linux.svg</file>
+  </gresource>
+</gresources>

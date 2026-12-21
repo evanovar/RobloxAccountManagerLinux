@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Evanovar RAM
+GenericName=Roblox Account Manager
+Comment=Launch Roblox profiles with Nightcap
+Exec=evanovar-ram
+Icon=io.github.evanovar.RobloxAccountManagerLinux
+StartupWMClass=io.github.evanovar.RobloxAccountManagerLinux
+Terminal=false
+Categories=Game;
+Keywords=Roblox;Nightcap;RAM;

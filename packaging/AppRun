@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+APPDIR=$(cd "$(dirname "$0")" && pwd)
+export APPDIR
+exec /lib64/ld-linux-x86-64.so.2 --library-path "$APPDIR/usr/lib" "$APPDIR/usr/bin/evanovar-ram" "$@"
